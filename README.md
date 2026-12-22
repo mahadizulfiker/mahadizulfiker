@@ -2,7 +2,7 @@
 
 **AI product engineer and full-stack software engineer.** I take products from an idea to live: AI agents that answer the phone and the inbox, iOS and Android apps, web platforms that handle real money, and the servers under them.
 
-Based in Dhaka, Bangladesh (GMT+6), working remotely with teams worldwide. I have shipped for teams in Saudi Arabia, South Korea and Bangladesh.
+Based in Dhaka, Bangladesh (GMT+6), working remotely with teams worldwide. I have shipped for teams in Saudi Arabia, South Korea and Bangladesh, done brief UK client work, and turned down a full-time remote offer from London Maths & Science College in the UK to finish my degree.
 
 **[mahadizulfiker.dev](https://mahadizulfiker.dev)** · [Résumé](https://mahadizulfiker.dev/resume) · [LinkedIn](https://www.linkedin.com/in/mahadi-zulfiker) · [Email](mailto:mahade.adib45@gmail.com)
 
@@ -10,7 +10,7 @@ Based in Dhaka, Bangladesh (GMT+6), working remotely with teams worldwide. I hav
 
 | Project | What it is | My part |
 | :-- | :-- | :-- |
-| [Live2030](https://mahadizulfiker.dev/work/live2030) | Arabic-first live-streaming and voice-party app, live on Google Play | Primary author |
+| [Live2030](https://mahadizulfiker.dev/work/live2030) | Arabic-first live-streaming and voice-party app, live on Google Play | Sole engineer |
 | [Commerce ERP](https://mahadizulfiker.dev/work/commerce-erp) | Multi-tenant ERP for cash-on-delivery online sellers | Architect and sole engineer |
 | [SeloraX Voice AI](https://mahadizulfiker.dev/work/selorax-voice-ai) | AI phone agent that speaks Bangla on inbound and outbound calls | Primary builder |
 | [SeloraX Cloud](https://mahadizulfiker.dev/work/selorax-cloud) | Self-hosted cloud for apps, databases and backups, written in Go | Core engineer, about 80% |
