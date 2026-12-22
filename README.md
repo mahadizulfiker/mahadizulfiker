@@ -2,7 +2,7 @@
 
 **AI product engineer and full-stack software engineer.** I take products from an idea to live: AI agents that answer the phone and the inbox, iOS and Android apps, web platforms that handle real money, and the servers under them.
 
-Based in Dhaka, Bangladesh (GMT+6), working remotely with teams worldwide. I have shipped for teams in Saudi Arabia, South Korea and Bangladesh, done brief UK client work, and turned down a full-time remote offer from London Maths & Science College in the UK to finish my degree.
+Based in Dhaka, Bangladesh (GMT+6), working remotely with teams worldwide. I have shipped for teams in the UK, Saudi Arabia, South Korea and Bangladesh.
 
 **[mahadizulfiker.dev](https://mahadizulfiker.dev)** · [Résumé](https://mahadizulfiker.dev/resume) · [LinkedIn](https://www.linkedin.com/in/mahadi-zulfiker) · [Email](mailto:mahade.adib45@gmail.com)
 
