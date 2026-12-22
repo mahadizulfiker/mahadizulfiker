@@ -1,5 +1,5 @@
 <a href="https://mahadizulfiker.dev">
-  <img src="./banner.png" width="100%" alt="Mahadi Zulfiker — AI Product Engineer" />
+  <img src="./banner.png" width="100%" alt="Mahadi Zulfiker: AI Product Engineer" />
 </a>
 
 <p align="center">
