@@ -1,6 +1,4 @@
-<p align="left">
-  <img src="./avatar.png" width="96" height="96" alt="Mahadi Zulfiker" align="left" style="border-radius: 50%;" />
-</p>
+<img src="./avatar.png" width="96" height="96" alt="Mahadi Zulfiker" align="left" hspace="16" vspace="4" />
 
 # Mahadi Zulfiker
 
