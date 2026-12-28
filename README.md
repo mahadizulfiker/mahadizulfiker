@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  Shipping production software for teams in the <strong>UK, Saudi Arabia, South Korea and Bangladesh</strong>.<br/>
+  Shipping production software for teams in <strong>Saudi Arabia, South Korea and Bangladesh</strong>.<br/>
   Working remotely across UK/EU hours and US East mornings.
 </p>
 
